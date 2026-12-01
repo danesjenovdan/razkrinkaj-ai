@@ -121,19 +121,19 @@ async function onNewsletterSubmit() {
                 </label>
               </div>
               <div class="form-group">
-                <div class="checkbox">
-                  <input
-                    type="checkbox"
-                    id="newsletter-checkbox"
-                    required
-                    v-model="newsletterConsent"
-                  />
-                  <label for="newsletter-checkbox">
-                    <span>
-                      Strinjam se, da mi Danes je nov dan po e-pošti pošilja
-                      Občasnik in druga obvestila.
-                    </span>
-                  </label>
+                <div class="newsletter-disclaimer">
+                  S klikom na »Naroči se« soglašate, da
+                  <a href="https://danesjenovdan.si/" target="_blank"
+                    >Danes je nov dan</a
+                  >
+                  vaš e-naslov uporablja za pošiljanje novičnika. Od prejemanja
+                  se lahko kadarkoli odjavite s klikom na povezavo za odjavo v
+                  prejetem sporočilu. Več informacij najdete v
+                  <a
+                    href="https://danesjenovdan.si/politika-zasebnosti-in-varstva-osebnih-podatkov/"
+                    target="_blank"
+                    >Politiki zasebnosti</a
+                  >.
                 </div>
               </div>
               <div class="form-group">
@@ -371,6 +371,22 @@ footer {
                   transform-origin: center;
                   transform: rotate(45deg);
                 }
+              }
+            }
+          }
+
+          .newsletter-disclaimer {
+            font-size: 0.75rem;
+            line-height: 1.2;
+            color: var(--color-text);
+
+            a {
+              font-weight: 500;
+              color: inherit;
+              text-decoration: underline;
+
+              &:hover {
+                text-decoration: none;
               }
             }
           }
